@@ -25,7 +25,9 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  **Wednesday, May 4th**  <-------------------
+------------------->  **Soon**  <-------------------
+
+What? Soon? Yes. We're delaying Beaker's release in order to keep our internal testing environment stable for currently moving processes. At this point, we believe we'll be able to release by Friday, and will update here with more info if that changes.
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
