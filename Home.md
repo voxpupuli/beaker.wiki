@@ -25,7 +25,10 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  **Wednesday May 18 2016**  <-------------------
+------------------->  **ASAP**  <-------------------
+
+What? ASAP? Yes. CI has uncovered some dependency issues that we're working through. Once we've
+got those figured out, we'll release the next version of Beaker.
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
