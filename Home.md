@@ -12,7 +12,7 @@ Mmm, food.
 
 ### So What's the New Hotness?
 
-- [beaker 2.48.0](https://rubygems.org/gems/beaker/versions/2.48.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/2.48.0)
+- [beaker 2.48.1](https://rubygems.org/gems/beaker/versions/2.48.1) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/2.48.1)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Any Reason I Should Doubt the Hotness?
@@ -33,6 +33,6 @@ If you have reason to need a release sooner, create a JIRA issue for this conver
 
 The next release will be a **PATCH** release (default) ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/2.48.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/2.48.1...master).
 
 For work that's currently waiting to be merged, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
