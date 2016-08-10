@@ -23,7 +23,10 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  **Wednesday, August 10th, 2016**  <-------------------
+------------------->  **ASAP**  <-------------------
+
+ASAP? Yes. We're delaying the Beaker release at this time to keep things stable for other internal
+Puppet teams. As soon as we can, we'll cut the next version, and update here when that's done.
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
