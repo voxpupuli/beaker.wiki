@@ -28,6 +28,9 @@ This section is for known issues caused by the latest release that are (hopefull
 **NOTE** That this will be a major version change. We'll be moving to Beaker 3.0.0. As we push
 changes for this, we'll update this doc with information needed for upgrading.
 
+**Follow-up** Actually, we're not yet there for a Beaker 3.0.0 release. So tomorrow's release
+will be a 2.y release. The next one (scheduled for Sept. 21st) is slated to be the 3.0.0 release.
+
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
 If you have reason to need a release sooner, create a JIRA issue for this conversation, and we can talk about it there.
