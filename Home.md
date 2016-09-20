@@ -23,10 +23,13 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  **Wednesday, September 21st**  <-------------------
+------------------->  **Monday, September 26th**  <-------------------
 
 **NOTE** That this will be a major version change. We'll be moving to Beaker 3.0.0. As we push
 changes for this, we'll update this doc with information needed for upgrading.
+
+**NOTE** The reason for the delay is that we'd like to keep internal infrastructure stable for
+other teams internally this week. We should be clear to release Monday.
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
