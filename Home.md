@@ -23,9 +23,12 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  **Wednesday, October 19rd**  <-------------------
+------------------->  **Monday, October 24th**  <-------------------
 
-**NOTE** Releasing on a Monday for internal team coverage reasons.
+What? Monday? We've delayed the release from the regularly scheduled 19th to keep things stable
+for internal teams. Note that [beaker-rspec](https://github.com/puppetlabs/beaker-rspec) & 
+[beaker-pe](https://github.com/puppetlabs/beaker-pe) are also on release hold, and that new
+versions of them will come out on Monday as well. 
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
