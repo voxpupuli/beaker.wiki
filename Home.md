@@ -4,7 +4,7 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 ### Official Status GIF/img
 
-![](http://25.media.tumblr.com/tumblr_lox02eaI2C1r0wgiuo1_400.gif)
+![](http://66.media.tumblr.com/a95790987b581c475cbe2e87b487d195/tumblr_neaiyoGJk11sl21koo1_400.gif)
 
 Official Status Caption Attempt:
 
@@ -12,7 +12,7 @@ Official Status Caption Attempt:
 
 ### So What's the New Hotness?
 
-- [beaker 3.1.0](https://rubygems.org/gems/beaker/versions/3.1.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.1.0)
+- [beaker 3.2.0](https://rubygems.org/gems/beaker/versions/3.2.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.2.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Any Reason I Should Doubt the Hotness?
@@ -23,12 +23,7 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  **Monday, October 24th**  <-------------------
-
-What? Monday? We've delayed the release from the regularly scheduled 19th to keep things stable
-for internal teams. Note that [beaker-rspec](https://github.com/puppetlabs/beaker-rspec) & 
-[beaker-pe](https://github.com/puppetlabs/beaker-pe) are also on release hold, and that new
-versions of them will come out on Monday as well. 
+------------------->  **Wednesday, November 2nd**  <------------------- 
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
