@@ -4,7 +4,7 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 ### Official Status GIF/img
 
-![](http://66.media.tumblr.com/a95790987b581c475cbe2e87b487d195/tumblr_neaiyoGJk11sl21koo1_400.gif)
+![](http://i.imgur.com/NWFDC1q.gif)
 
 Official Status Caption Attempt:
 
@@ -23,7 +23,9 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  **Wednesday, November 2nd**  <------------------- 
+------------------->  [**Monday, November 7th**](https://tickets.puppetlabs.com/browse/BKR/fixforversion/21904)  <-------------------
+
+**Monday???*** Yes. We're delaying the release to keep things internally stable for other teams processes.
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
@@ -31,8 +33,9 @@ If you have reason to need a release sooner, create a JIRA issue for this conver
 
 ### But What Will Be in the Next Hotness?
 
-The next release will be a **PATCH** release (default) ([semver.org](http://semver.org/) for context).
+Our releases are **MINOR** releases, as they typically contain backwards-compatible new functionality
+([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/3.1.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/3.2.0...master).
 
 For work that's currently waiting to be merged, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
