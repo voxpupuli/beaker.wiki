@@ -4,11 +4,11 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 ### Official Status GIF/img
 
-![Adios](http://i.giphy.com/eG9eIks8roCis.gif)
+![](http://i.giphy.com/1tMAf3nLWDujC.gif)
 
 Official Status Caption Attempt:
 
-Adios!
+Happy New Year!
 
 ### So What's the New Hotness?
 
