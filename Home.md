@@ -4,11 +4,11 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 ### Official Status GIF/img
 
-![](http://i.giphy.com/1tMAf3nLWDujC.gif)
+![](http://67.media.tumblr.com/1b736c0d3868afe3ea32d9acad873215/tumblr_ogmeccEq9V1qb3o8to6_500.gif)
 
 Official Status Caption Attempt:
 
-Happy New Year!
+Sayonara!
 
 ### So What's the New Hotness?
 
