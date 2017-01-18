@@ -4,17 +4,15 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 ### Official Status GIF/img
 
-![](https://media.giphy.com/media/oIWnsx5ZH9Vvi/giphy.gif)
+![](https://media.giphy.com/media/l3q2wAsJ71oq4MT0A/giphy.gif)
 
 Official Status Caption Attempt:
 
-Just one more in the snow!
-
-(Context: it's snowing pretty hard for us in Portland right now)
+Not going quite to plan
 
 ### So What's the New Hotness?
 
-- [beaker 3.8.0](https://rubygems.org/gems/beaker/versions/3.8.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.8.0)
+- [beaker 3.9.0](https://rubygems.org/gems/beaker/versions/3.9.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.9.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Any Reason I Should Doubt the Hotness?
@@ -25,7 +23,7 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  [**Wednesday, January 25th**](https://tickets.puppetlabs.com/browse/BKR/fixforversion/23213)  <-------------------
+------------------->  [**Wednesday, January 25th**](https://tickets.puppetlabs.com/browse/BKR/fixforversion/23303)  <-------------------
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
@@ -36,6 +34,6 @@ If you have reason to need a release sooner, create a JIRA issue for this conver
 Our releases are **MINOR** releases, as they typically contain backwards-compatible new functionality
 ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/3.8.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/3.9.0...master).
 
 For work that's currently waiting to be merged, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
