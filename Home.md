@@ -2,17 +2,17 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 # Released Beaker Info
 
-### [Official Status GIF/img](https://media.giphy.com/media/l3q2wAsJ71oq4MT0A/giphy.gif)
+### [Official Status GIF/img](http://i.giphy.com/kHcGSZCjSHug0.gif)
 
-![](https://media.giphy.com/media/l3q2wAsJ71oq4MT0A/giphy.gif)
+![](http://i.giphy.com/kHcGSZCjSHug0.gif)
 
 Official Status Caption Attempt:
 
-Not going quite to plan
+Yes!
 
 ### So What's the New Hotness?
 
-- [beaker 3.9.0](https://rubygems.org/gems/beaker/versions/3.9.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.9.0)
+- [beaker 3.10.0](https://rubygems.org/gems/beaker/versions/3.10.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.10.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Any Reason I Should Doubt the Hotness?
@@ -34,6 +34,6 @@ If you have reason to need a release sooner, create a JIRA issue for this conver
 Our releases are **MINOR** releases, as they typically contain backwards-compatible new functionality
 ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/3.9.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/3.10.0...master).
 
 For work that's currently waiting to be merged, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
