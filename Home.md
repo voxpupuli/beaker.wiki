@@ -23,9 +23,11 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  [**Wednesday, Feb 22nd**](https://tickets.puppetlabs.com/browse/BKR/fixforversion/23901)  <-------------------
+------------------->  [**ASAP**](https://tickets.puppetlabs.com/browse/BKR/fixforversion/23901)  <-------------------
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
+
+**Wait, ASAP?** Yes. We're delaying the release to accommodate other internal releases that we could affect.
 
 If you have reason to need a release sooner, create a JIRA issue for this conversation, and we can talk about it there.
 
