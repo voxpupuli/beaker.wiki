@@ -21,7 +21,7 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Hotness!  When is the Next Hotness Coming Out?
 
-------------------->  [March 15 2017](https://tickets.puppetlabs.com/browse/BKR/fixforversion/24204)  <-------------------
+------------------->  [March 22 2017](https://tickets.puppetlabs.com/browse/BKR/fixforversion/24204)  <-------------------
 
 Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
 
