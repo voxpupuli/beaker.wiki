@@ -12,7 +12,7 @@ Official Status Caption Attempt:
 
 ### So What's the New Hotness?
 
-- [beaker 3.30.0](https://rubygems.org/gems/beaker/versions/3.31.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.31.0)
+- [beaker 3.31.0](https://rubygems.org/gems/beaker/versions/3.31.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.31.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Any Reason I Should Doubt the Hotness?
