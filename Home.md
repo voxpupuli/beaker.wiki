@@ -2,38 +2,38 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 # Released Beaker Info
 
-### [Official Status GIF/img](https://media.giphy.com/media/d2jibZKKA0k3RUgU/giphy.gif)
+### [Official Status GIF/img](https://i.chzbgr.com/full/8592531712/h02C8DECA/)
 
-![](https://media.giphy.com/media/d2jibZKKA0k3RUgU/giphy.gif)
+![](https://i.chzbgr.com/full/8592531712/h02C8DECA/)
 
 Official Status Caption Attempt:
 
-New version says hi
+Walking along, walking along-- wait, wuh? (It's a new beaker)
 
-### So What's the New Hotness?
+### So What's the New Beaker?
 
-- [beaker 3.35.0](https://rubygems.org/gems/beaker/versions/3.35.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.35.0)
+- [beaker 3.36.0](https://rubygems.org/gems/beaker/versions/3.36.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/3.36.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
-### Any Reason I Should Doubt the Hotness?
+### Any Reason I Should Doubt Beaker?
 
 This section is for known issues caused by the latest release that are (hopefully) being worked on right now.  It can also include issues that weren't caused by the release, but are known to be affecting people currently.  This is not intended to be a complete list, just a quick at-a-glance view to give people an idea if they should be ducking, or not using the newest stuff out there.
 
 # Development Beaker Info
 
-### But I Need More Hotness!  When is the Next Hotness Coming Out?
+### But I Need More Beaker!  When is the Next Beaker Coming Out?
 
-------------------->  May 30th, 2018  <-------------------
+------------------->  July 11th, 2018  <-------------------
 
-Beaker is scheduled to be released every two weeks following the closing of our sprints on Wednesdays.
+Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays.
 
 If you have reason to need a release sooner, create a JIRA issue for this conversation, and we can talk about it there.
 
-### But What Will Be in the Next Hotness?
+### But What Will Be in the Next Beaker?
 
 Our releases are **MINOR** releases, as they typically contain backwards-compatible new functionality
 ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/3.35.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/3.36.0...master).
 
 For work that's currently waiting to be merged, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
