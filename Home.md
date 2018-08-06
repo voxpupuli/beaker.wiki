@@ -2,9 +2,9 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 # Released Beaker Info
 
-### [Official Status GIF/img](https://media0.giphy.com/media/K9z3im98oo9Ve/giphy.gif)
+### [Official Status GIF/img](https://thumbs.gfycat.com/FailingWhichAmericanquarterhorse-size_restricted.gif)
 
-![](https://media0.giphy.com/media/K9z3im98oo9Ve/giphy.gif)
+![](https://thumbs.gfycat.com/FailingWhichAmericanquarterhorse-size_restricted.gif)
 
 Official Status Caption Attempt:
 
