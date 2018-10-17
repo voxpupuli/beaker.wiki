@@ -23,7 +23,9 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Beaker!  When is the Next Beaker Coming Out?
 
-------------------->  August 22nd, 2018  <-------------------
+------------------->  Soon  <-------------------
+
+Beaker was scheduled to go out Wednesday, October 17th, but we're delaying it for some product releases right now. We're thinking Thursday morning of next week (the 25th), but we'll see what happens & keep you updated here.
 
 Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays.
 
