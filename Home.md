@@ -2,17 +2,17 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 # Released Beaker Info
 
-### [Official Status GIF/img](https://thumbs.gfycat.com/FailingWhichAmericanquarterhorse-size_restricted.gif)
+### [Official Status GIF/img](https://66.media.tumblr.com/b2b7ea7269d2bb76bfa2b2c59da35034/tumblr_o6tdvy2KAk1uscwiro1_500.gif)
 
-![](https://thumbs.gfycat.com/FailingWhichAmericanquarterhorse-size_restricted.gif)
+![](https://66.media.tumblr.com/b2b7ea7269d2bb76bfa2b2c59da35034/tumblr_o6tdvy2KAk1uscwiro1_500.gif)
 
 Official Status Caption Attempt:
 
-Rolling out!
+Happy Halloween!
 
 ### So What's the New Beaker?
 
-- [beaker 4.0.0](https://rubygems.org/gems/beaker/versions/4.0.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.0.0) - This is a major version, so if you're using pessimistic versioning you'll have to manually update to `~>4.0`. Please see the [upgrade information and guidelines](https://github.com/puppetlabs/beaker/blob/4.0.0/docs/how_to/upgrade_from_3_to_4.md) for more information.
+- [beaker 4.1.0](https://rubygems.org/gems/beaker/versions/4.1.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.1.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Any Reason I Should Doubt Beaker?
@@ -23,9 +23,7 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Beaker!  When is the Next Beaker Coming Out?
 
-------------------->  Soon  <-------------------
-
-Beaker was scheduled to go out Wednesday, October 17th, but we're delaying it for some product releases right now. We're thinking Thursday morning of next week (the 25th), but we'll see what happens & keep you updated here.
+------------------->  Wednesday, November 15th  <-------------------
 
 Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays.
 
@@ -36,6 +34,6 @@ If you have reason to need a release sooner, create a JIRA issue for this conver
 Our releases are **MINOR** releases, as they typically contain backwards-compatible new functionality
 ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.0.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.1.0...master).
 
 For work that's currently waiting to be merged, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
