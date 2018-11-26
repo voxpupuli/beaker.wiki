@@ -23,7 +23,9 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Beaker!  When is the Next Beaker Coming Out?
 
-------------------->  Wednesday, November 15th  <-------------------
+------------------->  Wednesday, November 28th  <-------------------
+
+November 15th was skipped, as the only changes merged were beaker testing ones that didn't require a release to be used.
 
 Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays.
 
