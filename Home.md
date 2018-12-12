@@ -2,9 +2,9 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 # Released Beaker Info
 
-### [Official Status GIF/img](https://media.giphy.com/media/r3jTnU6iEwpbO/giphy.gif)
+### [Official Status GIF/img](https://media.giphy.com/media/wpci3xdYmUZG/giphy.gif)
 
-![](https://media.giphy.com/media/r3jTnU6iEwpbO/giphy.gif)
+![](https://media.giphy.com/media/wpci3xdYmUZG/giphy.gif)
 
 Official Status Caption Attempt:
 
