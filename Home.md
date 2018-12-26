@@ -2,7 +2,7 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 # Released Beaker Info
 
-### [Official Status GIF/img](https://media.giphy.com/media/wpci3xdYmUZG/giphy.gif)
+### [Official Status GIF/img](https://media.giphy.com/media/BM5piDpZ9neV2/giphy.gif)
 
 ![](https://media.giphy.com/media/wpci3xdYmUZG/giphy.gif)
 
@@ -23,7 +23,8 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Beaker!  When is the Next Beaker Coming Out?
 
-------------------->  Wednesday, December 26th  <-------------------
+------------------->  Wednesday, January 9th  <-------------------
+There was no release performed on December 26th because no code changes landed.
 
 Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays.
 
