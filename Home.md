@@ -2,7 +2,7 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 # Released Beaker Info
 
-### [Official Status GIF/img](https://media.giphy.com/media/Maz1hoeGskARW/giphy.gif)
+### [Official Status GIF/img](https://giphy.com/embed/Maz1hoeGskARW)
 
 ![](https://media.giphy.com/media/Maz1hoeGskARW/giphy.gif)
 
