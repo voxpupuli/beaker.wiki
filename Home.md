@@ -23,7 +23,9 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Beaker!  When is the Next Beaker Coming Out?
 
-------------------->  Wednesday, February 6th  <-------------------
+------------------->  Wednesday, February 20th  <-------------------
+
+**NOTE** Beaker was scheduled to be released on Feb 6th, but there were [no changes outstanding](https://github.com/puppetlabs/beaker/compare/4.5.0...master), so the release was skipped. See you next time!
 
 Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays.
 
