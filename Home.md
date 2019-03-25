@@ -32,7 +32,7 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ------------------->  Wednesday, March 27th  <-------------------
 
-Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays. The release that was originally planned for March 20th is now targeted for March 27th due to redness in our CI test suite.
+Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays. The release that was originally planned for March 20th is now targeted for March 27th due to redness in our CI test suite - which we are currently fixing.
 
 If you have reason to need a release sooner, create a JIRA issue for this conversation, and we can talk about it there.
 
