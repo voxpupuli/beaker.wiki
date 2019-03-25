@@ -30,9 +30,9 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Beaker!  When is the Next Beaker Coming Out?
 
-------------------->  Wednesday, March 20th  <-------------------
+------------------->  Wednesday, March 27th  <-------------------
 
-Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays.
+Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays. The release that was originally planned for March 20th is now targeted for March 27th due to redness in our CI test suite.
 
 If you have reason to need a release sooner, create a JIRA issue for this conversation, and we can talk about it there.
 
