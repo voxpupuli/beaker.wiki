@@ -2,20 +2,13 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 # Released Beaker Info
 
-### [Official Status GIF/img](https://media.giphy.com/media/10MFEWvzXT01Us/giphy.gif)
+### [Official Status GIF/img](https://media.giphy.com/media/12cUnvWJjICly0/giphy.gif)
 
-![](https://media.giphy.com/media/10MFEWvzXT01Us/giphy.gif)
+![](https://media.giphy.com/media/12cUnvWJjICly0/giphy.gif)
 
 Official Status Caption Attempt:
 
-> Touch, I remember touch  
-Pictures came with touch  
-A painter in my mind  
-Tell me what you see  
-A tourist in a dream  
-A visitor it seems  
-A half-forgotten song  
-Where do I belong?
+> The relationship between these mycorrhizal fungi and the plants they connect is now known to be ancient (around four hundred and fifty million years old) and largely one of mutualism—a subset of symbiosis in which both organisms benefit from their association. In the case of the mycorrhizae, the fungi siphon off food from the trees, taking some of the carbon-rich sugar that they produce during photosynthesis. The plants, in turn, obtain nutrients such as phosphorus and nitrogen that the fungi have acquired from the soil, by means of enzymes that the trees do not possess…
 
 ### So What's the New Beaker?
 
