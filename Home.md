@@ -12,7 +12,7 @@ Official Status Caption Attempt:
 
 ### So What's the New Beaker?
 
-- [beaker 4.7.0](https://rubygems.org/gems/beaker/versions/4.7.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.7.0)
+- [beaker 4.8.0](https://rubygems.org/gems/beaker/versions/4.8.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.8.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Any Reason I Should Doubt Beaker?
@@ -23,11 +23,7 @@ This section is for known issues caused by the latest release that are (hopefull
 
 ### But I Need More Beaker!  When is the Next Beaker Coming Out?
 
-------------------->  Wednesday, May 1st  <-------------------
-
-Beaker is scheduled to be released every month following the closing of our sprints on Wednesdays.
-
-If you have reason to need a release sooner, create a JIRA issue for this conversation, and we can talk about it there.
+Beaker is to be released when new changes are merged.
 
 ### But What Will Be in the Next Beaker?
 
