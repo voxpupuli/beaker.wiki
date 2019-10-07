@@ -12,7 +12,7 @@ Here's a beaker for you. And you too!
 
 ### So What's the New Beaker?
 
-- [beaker 4.13.0](https://rubygems.org/gems/beaker/versions/4.13.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.13.0)
+- [beaker 4.13.1](https://rubygems.org/gems/beaker/versions/4.13.1) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.13.1)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Known Issues: Any Reason I Should Doubt Beaker?
