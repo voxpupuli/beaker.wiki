@@ -8,8 +8,6 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 Official Status Caption Attempt:
 
-Here's a beaker for you. And you too!
-
 ### So What's the New Beaker?
 
 - [beaker 4.16.0](https://rubygems.org/gems/beaker/versions/4.16.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.16.0)
