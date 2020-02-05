@@ -2,9 +2,9 @@ This doc is to be able to give people some idea of Beaker's current status.  It'
 
 # Released Beaker Info
 
-### [Official Status GIF/img](https://media1.tenor.com/images/3955b2a55e9a5f83dd74934ac4e84dc5/tenor.gif?itemid=14295399)
+### [Official Status GIF/img](https://media.giphy.com/media/m9eG1qVjvN56H0MXt8/giphy.gif)
 
-![](https://media1.tenor.com/images/3955b2a55e9a5f83dd74934ac4e84dc5/tenor.gif?itemid=14295399)
+![](https://media.giphy.com/media/m9eG1qVjvN56H0MXt8/giphy.gif)
 
 Official Status Caption Attempt:
 
@@ -12,7 +12,7 @@ Here's a beaker for you. And you too!
 
 ### So What's the New Beaker?
 
-- [beaker 4.14.1](https://rubygems.org/gems/beaker/versions/4.14.1) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.14.1)
+- [beaker 4.16.0](https://rubygems.org/gems/beaker/versions/4.16.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.16.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Known Issues: Any Reason I Should Doubt Beaker?
@@ -30,6 +30,6 @@ Beaker will be released when new changes are merged.
 Our releases are **MINOR** releases, as they typically contain backwards-compatible new functionality
 ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.14.1...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.16.0...master).
 
 For work that's currently being reviewed before merge, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
