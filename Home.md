@@ -28,6 +28,6 @@ Beaker will be released when new changes are merged.
 Our releases are **MINOR** releases, as they typically contain backwards-compatible new functionality
 ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.17.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.18.0...master).
 
 For work that's currently being reviewed before merge, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
