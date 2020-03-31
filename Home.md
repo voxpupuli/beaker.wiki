@@ -10,7 +10,7 @@ Official Status Caption Attempt:
 
 ### So What's the New Beaker?
 
-- [beaker 4.20.0](https://rubygems.org/gems/beaker/versions/4.20.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.20.0)
+- [beaker 4.21.0](https://rubygems.org/gems/beaker/versions/4.21.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.21.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Known Issues: Any Reason I Should Doubt Beaker?
@@ -28,6 +28,6 @@ Beaker will be released when new changes are merged.
 Our releases are **MINOR** releases, as they typically contain backwards-compatible new functionality
 ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.20.0...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.21.0...master).
 
 For work that's currently being reviewed before merge, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
