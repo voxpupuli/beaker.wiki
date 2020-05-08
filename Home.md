@@ -10,7 +10,7 @@ Official Status Caption Attempt:
 
 ### So What's the New Beaker?
 
-- [beaker 4.21.0](https://rubygems.org/gems/beaker/versions/4.22.1) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.22.1)
+- [beaker 4.22.1](https://rubygems.org/gems/beaker/versions/4.22.1) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.22.1)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Known Issues: Any Reason I Should Doubt Beaker?
