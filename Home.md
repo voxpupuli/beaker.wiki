@@ -10,12 +10,12 @@ Official Status Caption Attempt:
 
 ### So What's the New Beaker?
 
-- [beaker 4.22.1](https://rubygems.org/gems/beaker/versions/4.22.1) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.22.1)
+- [beaker 4.30.0](https://rubygems.org/gems/beaker/versions/4.30.0) - [Release Notes](https://github.com/puppetlabs/beaker/releases/tag/4.30.0)
 - beaker library information can be found [at the docs](https://github.com/puppetlabs/beaker/blob/master/docs/concepts/beaker_libraries.md)
 
 ### Known Issues: Any Reason I Should Doubt Beaker?
 
-This section is for known issues caused by the latest release that are (hopefully) being worked on right now.  It can also include issues that weren't caused by the release, but are known to be affecting people currently.  This is not intended to be a complete list, just a quick at-a-glance view to give people an idea if they should be ducking, or not using the newest stuff out there.
+This section is for known issues caused by the latest release that are (hopefully) being worked on right now.  It can also include issues that weren't caused by the release but are known to be affecting people currently.  This is not intended to be a complete list, just a quick at-a-glance view to give people an idea if they should be ducking, or not using the newest stuff out there.
 
 # Development Beaker Info
 
@@ -28,6 +28,6 @@ Beaker will be released when new changes are merged.
 Our releases are **MINOR** releases, as they typically contain backwards-compatible new functionality
 ([semver.org](http://semver.org/) for context).
 
-You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.22.1...master).
+You can check work that has already been merged between the last release and now with this [commit compare page](https://github.com/puppetlabs/beaker/compare/4.30.0...master).
 
 For work that's currently being reviewed before merge, check our [github PRs page](https://github.com/puppetlabs/beaker/pulls).
